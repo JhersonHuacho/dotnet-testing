@@ -1,6 +1,6 @@
 ﻿using EmployeeManagement.Business;
 using EmployeeManagement.DataAccess.Services;
-using EmployeeManagement.Services.Test._03.SettingUpTestsAndControllingTestExecution.Services;
+using EmployeeManagement.Test._03.SettingUpTestsAndControllingTestExecution.Services;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace EmployeeManagement.Test._03.SettingUpTestsAndControllingTestExecution.Fixture;

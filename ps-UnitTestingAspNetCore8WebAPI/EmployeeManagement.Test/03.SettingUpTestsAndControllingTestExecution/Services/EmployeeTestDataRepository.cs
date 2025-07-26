@@ -2,7 +2,7 @@
 using EmployeeManagement.DataAccess.Services;
 using System.Threading.Tasks;
 
-namespace EmployeeManagement.Services.Test._03.SettingUpTestsAndControllingTestExecution.Services;
+namespace EmployeeManagement.Test._03.SettingUpTestsAndControllingTestExecution.Services;
 
 public class EmployeeManagementTestDataRepository : IEmployeeManagementRepository
 {
