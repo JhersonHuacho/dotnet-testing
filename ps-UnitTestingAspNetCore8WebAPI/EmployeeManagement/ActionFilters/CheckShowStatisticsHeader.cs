@@ -9,15 +9,15 @@ namespace EmployeeManagement.ActionFilters
         {
             // if the ShowStatistics header is missing or set to false, 
             // a BadRequest must be returned.
-                 if (!context.HttpContext.Request.Headers.ContainsKey("ShowStatistics"))
+            if (!context.HttpContext.Request.Headers.ContainsKey("ShowStatistics"))
             {
                 context.Result = new BadRequestResult();
             }
 
             // get the ShowStatistics header 
             if (!bool.TryParse(
-                    context.HttpContext.Request.Headers["ShowStatistics"].ToString(), 
-                    out bool showStatisticsValue))
+                context.HttpContext.Request.Headers["ShowStatistics"].ToString(), 
+                out bool showStatisticsValue))
             {
                 context.Result = new BadRequestResult();
             }
