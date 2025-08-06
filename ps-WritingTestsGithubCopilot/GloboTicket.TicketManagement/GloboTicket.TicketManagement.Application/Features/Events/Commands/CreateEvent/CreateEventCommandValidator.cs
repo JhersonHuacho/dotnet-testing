@@ -14,11 +14,11 @@ namespace GloboTicket.TicketManagement.Application.Features.Events.Commands.Crea
             RuleFor(p => p.Date)
                 .NotEmpty().WithMessage("{PropertyName} is required.")
                 .NotNull()
-                .GreaterThan(DateTime.Now);
+                .GreaterThan(DateTime.Now).WithMessage("{PropertyName} must be in the future.");
 
             RuleFor(p => p.Price)
                 .NotEmpty().WithMessage("{PropertyName} is required.")
-                .GreaterThan(0);
+                .GreaterThan(0).WithMessage("{PropertyName} must be greater than zero.");
         }
     }
 }
