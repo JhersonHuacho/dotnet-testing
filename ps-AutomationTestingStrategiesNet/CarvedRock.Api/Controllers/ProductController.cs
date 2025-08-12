@@ -9,8 +9,11 @@ namespace CarvedRock.Api.Controllers;
 
 [ApiController]
 [Route("[controller]")]
-public partial class ProductController(ILogger<ProductController> logger, IProductLogic productLogic,
-     NewProductValidator validator, IWebHostEnvironment webHostEnv) : ControllerBase
+public partial class ProductController(
+    ILogger<ProductController> logger, 
+    IProductLogic productLogic,
+    NewProductValidator validator, 
+    IWebHostEnvironment webHostEnv) : ControllerBase
 {
     [HttpGet]
     [AllowAnonymous]
